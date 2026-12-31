@@ -12,8 +12,9 @@ I am particularly interested in transforming complex datasets into meaningful in
 
 - **Programming & Query Languages:** Python, SQL, DAX
 - **Python Libraries:** Pandas, NumPy, Matplotlib, Plotly, Scikit-learn, SciPy
-- **Business Intelligence:** Power BI, Microsoft Excel, 
+- **Business Intelligence:** Power BI, Microsoft Excel
 - **Database Technologies:** Google BigQuery, Microsoft Access
+- **Statistical Software:** IBM SPSS Statistics
 - **Analytical Methods:** Exploratory Data Analysis, Statistical Analysis, Predictive Modeling, Machine Learning, KPI Reporting, and Data Visualization
 
 
